@@ -1,8 +1,64 @@
 {
-  "updated_sgt": "2026-11-28 10:31 SGT",
-  "updated_iso": "2026-11-28T10:31:24.401442+08:00",
+  "updated_sgt": "2026-11-29 09:04 SGT",
+  "updated_iso": "2026-11-29T09:04:21.751011+08:00",
   "categories": {
     "World": [
+      {
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+      },
+      {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 16:53:20 GMT",
+        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+      },
+      {
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 14:10:01 GMT",
+        "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+      },
+      {
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 11:35:34 GMT",
+        "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+      },
+      {
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+      },
+      {
+        "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+        "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 07:31:14 GMT",
+        "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
+      },
+      {
+        "title": "Eight killed in Peruvian military helicopter crash",
+        "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 04:19:16 GMT",
+        "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
+      },
+      {
+        "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 28 Nov 2026 04:13:45 GMT",
+        "description": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
+      },
       {
         "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
         "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
@@ -16,71 +72,57 @@
         "source": "BBC World",
         "published": "Fri, 27 Nov 2026 21:55:53 GMT",
         "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
-      },
-      {
-        "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-        "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 20:34:45 GMT",
-        "description": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact."
-      },
-      {
-        "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-        "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 20:06:31 GMT",
-        "description": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 18:42:50 GMT",
-        "description": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
-      },
-      {
-        "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-        "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 18:00:40 GMT",
-        "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
-      },
-      {
-        "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-        "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 16:53:46 GMT",
-        "description": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights."
-      },
-      {
-        "title": "Brazil pushes back on Macron calling its meat 'doped'",
-        "link": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 15:54:15 GMT",
-        "description": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products."
-      },
-      {
-        "title": "Millions of wives in South Asia unprotected from marital rape - study",
-        "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 08:13:43 GMT",
-        "description": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not."
-      },
-      {
-        "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-        "link": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 27 Nov 2026 07:28:10 GMT",
-        "description": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home."
       }
     ],
     "Finance": [
       {
-        "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-        "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+        "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+        "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
         "source": "CNBC Finance",
-        "published": "Wed, 25 Nov 2026 21:56:43 GMT",
-        "description": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
+        "published": "Sat, 28 Nov 2026 21:25:53 GMT",
+        "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day."
+      },
+      {
+        "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+        "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 14:34:57 GMT",
+        "description": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers."
+      },
+      {
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 14:34:51 GMT",
+        "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began."
+      },
+      {
+        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 14:06:43 GMT",
+        "description": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war."
+      },
+      {
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 14:00:01 GMT",
+        "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
+      },
+      {
+        "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+        "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 13:46:46 GMT",
+        "description": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded mor"
+      },
+      {
+        "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+        "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 28 Nov 2026 13:00:02 GMT",
+        "description": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups."
       },
       {
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -90,32 +132,11 @@
         "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
       },
       {
-        "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-        "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+        "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+        "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
         "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 18:24:06 GMT",
-        "description": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year."
-      },
-      {
-        "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 18:20:32 GMT",
-        "description": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations."
-      },
-      {
-        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 15:52:00 GMT",
-        "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\""
-      },
-      {
-        "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-        "link": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 14:12:55 GMT",
-        "description": "EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms."
+        "published": "Fri, 27 Nov 2026 16:43:14 GMT",
+        "description": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers."
       },
       {
         "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
@@ -123,65 +144,9 @@
         "source": "CNBC Finance",
         "published": "Fri, 27 Nov 2026 13:21:56 GMT",
         "description": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession."
-      },
-      {
-        "title": "New car prices are at a record high. Here's where to look for deals",
-        "link": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 13:15:01 GMT",
-        "description": "While the average price of a new car hit $51,109 in October, according to Kelley Blue Book, many buyers are spending far less on their purchase. Here's how."
-      },
-      {
-        "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-        "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 13:00:42 GMT",
-        "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end."
-      },
-      {
-        "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-        "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 27 Nov 2026 10:13:44 GMT",
-        "description": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support."
       }
     ],
     "Technology": [
-      {
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "source": "TechCrunch",
-        "published": "Wed, 25 Nov 2026 22:44:32 +0000",
-        "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-      },
-      {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-        "source": "TechCrunch",
-        "published": "Wed, 25 Nov 2026 20:56:44 +0000",
-        "description": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority."
-      },
-      {
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "source": "TechCrunch",
-        "published": "Wed, 25 Nov 2026 20:03:27 +0000",
-        "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-      },
-      {
-        "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-        "source": "TechCrunch",
-        "published": "Wed, 25 Nov 2026 19:54:57 +0000",
-        "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-      },
-      {
-        "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-        "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-        "source": "TechCrunch",
-        "published": "Wed, 25 Nov 2026 19:54:32 +0000",
-        "description": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall."
-      },
       {
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -216,6 +181,41 @@
         "source": "TechCrunch",
         "published": "Thu, 26 Nov 2026 16:00:00 +0000",
         "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+      },
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "source": "TechCrunch",
+        "published": "Sat, 28 Nov 2026 22:28:01 +0000",
+        "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+        "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch",
+        "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+        "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      },
+      {
+        "title": "This new sports app is designed specifically for women’s sports",
+        "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+        "source": "TechCrunch",
+        "published": "Sat, 28 Nov 2026 16:43:39 +0000",
+        "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+      },
+      {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "source": "TechCrunch",
+        "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+        "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
       }
     ],
     "Crypto": [
@@ -234,11 +234,11 @@
         "description": "Key takeaways The House Financial Services Committee formally reported the amended American Reserve Modernization Act (H.R. 8957) on November 24; it now awaits possible consideration by the full House"
       },
       {
-        "title": "BNB Chain’s New Blockchain Hides Who Is Trading, But Not What They Trade",
-        "link": "https://bitcoinist.com/bnb-chain-new-blockchain-private-defi/",
+        "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
+        "link": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
         "source": "Bitcoinist",
-        "published": "Thu, 26 Nov 2026 14:55:42 +0000",
-        "description": "Key takeaways BNB Chain has proposed a new Layer 1 blockchain that allows users to interact with public DeFi applications using funds held in a shielded pool. Private payments conceal the parties, ass"
+        "published": "Sat, 28 Nov 2026 12:29:33 +0000",
+        "description": "Key takeaways CoinMarketCap&#8217;s Crypto Fear and Greed Index read 9 out of 100 on Saturday, reportedly its 16th straight day in extreme fear. Bitcoin briefly approached $55,000 last week, a two-yea"
       },
       {
         "title": "Will Bitcoin Recover? New Whale Data Offers Hope After 29.5% Price Drop",
@@ -278,146 +278,146 @@
     ],
     "Markets": [
       {
-        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+        "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+        "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Sat, 28 Nov 2026 00:00:00 GMT",
-        "description": "“Given my age, I never make a major new purchase without thinking about the future.”"
+        "published": "Sat, 28 Nov 2026 22:30:00 GMT",
+        "description": "“Our financial and healthcare situation has become increasingly concerning.”"
       },
       {
-        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+        "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 23:30:00 GMT",
-        "description": "Doing nothing and maintaining an even temperament is often the work of gods."
+        "published": "Sat, 28 Nov 2026 22:15:00 GMT",
+        "description": "“We have a house worth $450,000. Our combined annual income is $125,000.”"
       },
       {
-        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+        "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+        "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 23:15:00 GMT",
-        "description": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing."
-      },
-      {
-        "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-        "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 20:16:00 GMT",
-        "description": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026."
-      },
-      {
-        "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-        "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 19:55:00 GMT",
-        "description": "Medicare Advantage is starting to lose its all-in-one benefit."
-      },
-      {
-        "title": "The warnings behind this week’s stock-market rally",
-        "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 18:40:00 GMT",
-        "description": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist."
-      },
-      {
-        "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-        "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 17:04:00 GMT",
-        "description": "Luxury Advent calendars in particular — which can run hundreds of dollars — have seen a spike in sales. Here’s why."
+        "published": "Sat, 28 Nov 2026 18:15:00 GMT",
+        "description": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”"
       },
       {
         "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
         "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 16:00:00 GMT",
+        "published": "Sat, 28 Nov 2026 18:03:00 GMT",
         "description": "“Retirement is a financial status, not an age.”"
+      },
+      {
+        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 28 Nov 2026 16:00:00 GMT",
+        "description": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?"
       },
       {
         "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
         "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 15:45:00 GMT",
+        "published": "Sat, 28 Nov 2026 15:30:00 GMT",
         "description": "“My wife stopped working outside the home in 1970.”"
+      },
+      {
+        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+        "description": "“Given my age, I never make a major new purchase without thinking about the future.”"
+      },
+      {
+        "title": "What’s the most tax-efficient way to donate to charity?",
+        "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 28 Nov 2026 14:27:00 GMT",
+        "description": "How to make your donations beneficial for both you and the recipient"
       },
       {
         "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
         "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 27 Nov 2026 15:30:00 GMT",
+        "published": "Sat, 28 Nov 2026 14:01:00 GMT",
         "description": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”"
+      },
+      {
+        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 28 Nov 2026 13:30:00 GMT",
+        "description": "Doing nothing and maintaining an even temperament is often the work of gods."
       }
     ],
     "Singapore": [
       {
-        "title": "Lawsuits won't affect Google's investments in Malaysia: PM",
-        "link": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-lawsuits-google-investments-6588976",
+        "title": "From heart health to UTI prevention: What makes cranberries so good for you?",
+        "link": "https://www.channelnewsasia.com/wellness/cranberries-health-benefits-recipes-6559371",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 10:05:00 +0800",
+        "published": "Sun, 29 Nov 2026 08:34:37 +0800",
+        "description": "They not only pack a tart punch, they have considerable health benefits, too."
+      },
+      {
+        "title": "Inside the hospitality suites at Singapore's stadiums: What's the exclusive experience really like?",
+        "link": "https://www.channelnewsasia.com/entertainment/kallang-singapore-national-stadium-indoor-stadium-hospitality-suites-6581071",
+        "source": "CNA Singapore",
+        "published": "Sun, 29 Nov 2026 08:33:39 +0800",
+        "description": "CNA Lifestyle was invited by The Kallang Group to experience the hospitality suites at the Singapore Indoor Stadium and National Stadium to see how they compare with the usual concertgoing experience."
+      },
+      {
+        "title": "Spain heads to polls with far right in sight of power",
+        "link": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
+        "source": "CNA Singapore",
+        "published": "Sun, 29 Nov 2026 08:23:50 +0800",
         "description": ""
       },
       {
-        "title": "Britain's Princess Catherine climbs mountains, fights cancer in intimate documentary Heal",
-        "link": "https://www.channelnewsasia.com/entertainment/princess-catherine-cancer-documentary-heal-6588646",
+        "title": "Ovalle double sends Mexico to World Cup and Los Angeles Olympics",
+        "link": "https://www.channelnewsasia.com/sport/ovalle-double-sends-mexico-world-cup-and-los-angeles-olympics-6590101",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 09:32:00 +0800",
-        "description": "It provides the most intimate glimpse yet into the private life of Princess Catherine and her family, including the toll her cancer took on her physically and mentally."
-      },
-      {
-        "title": "New Zealand 330 for eight at lunch in second test v India",
-        "link": "https://www.channelnewsasia.com/sport/new-zealand-330-eight-lunch-in-second-test-v-india-6588861",
-        "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 08:25:55 +0800",
+        "published": "Sun, 29 Nov 2026 07:52:52 +0800",
         "description": ""
       },
       {
-        "title": "Jamaica rout Costa Rica to secure Women's World Cup berth",
-        "link": "https://www.channelnewsasia.com/sport/jamaica-rout-costa-rica-secure-womens-world-cup-berth-6588851",
+        "title": "Earthquake, multiple aftershocks rattle Los Angeles",
+        "link": "https://www.channelnewsasia.com/world/los-angeles-earthquake-magnitude-5-6590066",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 08:22:13 +0800",
+        "published": "Sun, 29 Nov 2026 07:19:00 +0800",
         "description": ""
       },
       {
-        "title": "How long does it take to get out of shape? Here's what happens when you take a break from exercise",
-        "link": "https://www.channelnewsasia.com/wellness/exercise-fitness-break-6569671",
+        "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
+        "link": "https://www.channelnewsasia.com/sport/kabayel-makes-quick-work-hysa-retain-wbc-heavyweight-belt-6590016",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 08:16:44 +0800",
-        "description": "Everyone misses workouts here and there. We asked experts what to expect after a break."
-      },
-      {
-        "title": "Why I walked over 200km across Spain in 9 days after burning out at work",
-        "link": "https://www.channelnewsasia.com/travel/spain-camino-de-santiago-walk-career-burnout-6562446",
-        "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 08:14:40 +0800",
-        "description": "A panic attack and a mid-career crisis led this writer to set off on this long, arduous walk. What did he learn in the end?&nbsp;"
-      },
-      {
-        "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-        "link": "https://www.channelnewsasia.com/business/us-black-friday-online-sales-cross-13-billion-adobe-says-6588836",
-        "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 08:06:42 +0800",
+        "published": "Sun, 29 Nov 2026 06:44:41 +0800",
         "description": ""
       },
       {
-        "title": "Lyon's international future in doubt after being dropped for New Zealand series",
-        "link": "https://www.channelnewsasia.com/sport/lyons-international-future-in-doubt-after-being-dropped-new-zealand-series-6588736",
+        "title": "Sosa seals Palmeiras' fourth Libertadores crown with win over Estudiantes",
+        "link": "https://www.channelnewsasia.com/sport/sosa-seals-palmeiras-fourth-libertadores-crown-win-over-estudiantes-6589946",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 06:57:22 +0800",
+        "published": "Sun, 29 Nov 2026 06:20:17 +0800",
         "description": ""
       },
       {
-        "title": "US government bars bandwidth provider RETN from American networks",
-        "link": "https://www.channelnewsasia.com/business/us-government-bars-bandwidth-provider-retn-american-networks-6588721",
+        "title": "Real Madrid suffer shock home defeat by Alaves as Bellingham sees red",
+        "link": "https://www.channelnewsasia.com/sport/real-madrid-suffer-shock-home-defeat-alaves-bellingham-sees-red-6589951",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 06:41:50 +0800",
+        "published": "Sun, 29 Nov 2026 06:19:29 +0800",
         "description": ""
       },
       {
-        "title": "Efficient Ireland seal fifth place with 38-14 win over Australia",
-        "link": "https://www.channelnewsasia.com/sport/efficient-ireland-seal-fifth-place-38-14-win-over-australia-6588686",
+        "title": "Pipe dream? Why China is in no rush to seal major gas pipeline deal with Russia",
+        "link": "https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196",
         "source": "CNA Singapore",
-        "published": "Sat, 28 Nov 2026 06:21:42 +0800",
-        "description": ""
+        "published": "Sun, 29 Nov 2026 06:10:12 +0800",
+        "description": "Formerly known as Power of Siberia 2, the proposed Power of Baikal pipeline would carry Russian gas to China via Mongolia, but a deal remains elusive despite years of talks. CNA visits a Chinese borde"
+      },
+      {
+        "title": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
+        "link": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211",
+        "source": "CNA Singapore",
+        "published": "Sun, 29 Nov 2026 06:00:00 +0800",
+        "description": "The approval reflects the convergence of a satellite boom, an AI bubble and the Trump administration’s disregard for environmental regulation, says an astronomer."
       }
     ],
     "US Politics": [
@@ -494,20 +494,6 @@
     ],
     "Science": [
       {
-        "title": "A fat-burning molecule has an unexpected benefit for your muscles",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261126063315.htm",
-        "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 23:42:17 EST",
-        "description": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dieta"
-      },
-      {
-        "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-        "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 22:56:06 EST",
-        "description": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen "
-      },
-      {
         "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
         "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
         "source": "Science Daily",
@@ -515,53 +501,67 @@
         "description": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakth"
       },
       {
-        "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+        "title": "Scientists may have discovered the hidden root cause of allergies",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
         "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 20:05:56 EST",
-        "description": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery chall"
+        "published": "Sat, 28 Nov 2026 08:58:25 EST",
+        "description": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive"
       },
       {
-        "title": "This dietary supplement may have an unexpected benefit for the brain",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261125045311.htm",
+        "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
         "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 18:34:32 EST",
-        "description": "A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with "
+        "published": "Sat, 28 Nov 2026 08:44:12 EST",
+        "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein co"
       },
       {
-        "title": "Common supplements rival antibiotics in treating severe gum disease",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
+        "title": "Scientists create stunning, non-fading paint without a single pigment",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
         "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 06:43:30 EST",
-        "description": "A combination of omega-3 and low-dose aspirin produced results comparable to antibiotics when used alongside standard treatment for severe gum disease, with benefits persisting long after supplementat"
+        "published": "Sat, 28 Nov 2026 08:34:17 EST",
+        "description": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silic"
       },
       {
-        "title": "The surprising reason women seem better at multitasking than men",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
+        "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
         "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 06:21:47 EST",
-        "description": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected diffe"
+        "published": "Sat, 28 Nov 2026 08:20:15 EST",
+        "description": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful "
       },
       {
-        "title": "This 345-million-year-old fossil had scientists fooled for decades",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+        "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
         "source": "Science Daily",
-        "published": "Thu, 26 Nov 2026 05:46:17 EST",
-        "description": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny tee"
+        "published": "Sat, 28 Nov 2026 07:04:21 EST",
+        "description": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career. Both severely disrupted sleep and sleeping nine or more hours a night "
       },
       {
-        "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+        "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
         "source": "Science Daily",
-        "published": "Fri, 27 Nov 2026 05:01:39 EST",
-        "description": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team"
+        "published": "Sat, 28 Nov 2026 04:37:58 EST",
+        "description": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effec"
       },
       {
-        "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+        "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
         "source": "Science Daily",
-        "published": "Fri, 27 Nov 2026 04:52:24 EST",
-        "description": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts d"
+        "published": "Sat, 28 Nov 2026 00:32:52 EST",
+        "description": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure an"
+      },
+      {
+        "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+        "source": "Science Daily",
+        "published": "Fri, 27 Nov 2026 23:03:17 EST",
+        "description": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity an"
+      },
+      {
+        "title": "A single psychedelic dose may relieve depression in just 48 hours",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+        "source": "Science Daily",
+        "published": "Fri, 27 Nov 2026 21:12:41 EST",
+        "description": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The fi"
       }
     ]
   },
@@ -571,74 +571,74 @@
   },
   "top10": [
     {
-      "title": "Lawsuits won't affect Google's investments in Malaysia: PM",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-lawsuits-google-investments-6588976",
+      "title": "From heart health to UTI prevention: What makes cranberries so good for you?",
+      "link": "https://www.channelnewsasia.com/wellness/cranberries-health-benefits-recipes-6559371",
       "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 10:05:00 +0800",
+      "published": "Sun, 29 Nov 2026 08:34:37 +0800",
+      "description": "They not only pack a tart punch, they have considerable health benefits, too."
+    },
+    {
+      "title": "Inside the hospitality suites at Singapore's stadiums: What's the exclusive experience really like?",
+      "link": "https://www.channelnewsasia.com/entertainment/kallang-singapore-national-stadium-indoor-stadium-hospitality-suites-6581071",
+      "source": "CNA Singapore",
+      "published": "Sun, 29 Nov 2026 08:33:39 +0800",
+      "description": "CNA Lifestyle was invited by The Kallang Group to experience the hospitality suites at the Singapore Indoor Stadium and National Stadium to see how they compare with the usual concertgoing experience."
+    },
+    {
+      "title": "Spain heads to polls with far right in sight of power",
+      "link": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
+      "source": "CNA Singapore",
+      "published": "Sun, 29 Nov 2026 08:23:50 +0800",
       "description": ""
     },
     {
-      "title": "Britain's Princess Catherine climbs mountains, fights cancer in intimate documentary Heal",
-      "link": "https://www.channelnewsasia.com/entertainment/princess-catherine-cancer-documentary-heal-6588646",
+      "title": "Ovalle double sends Mexico to World Cup and Los Angeles Olympics",
+      "link": "https://www.channelnewsasia.com/sport/ovalle-double-sends-mexico-world-cup-and-los-angeles-olympics-6590101",
       "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 09:32:00 +0800",
-      "description": "It provides the most intimate glimpse yet into the private life of Princess Catherine and her family, including the toll her cancer took on her physically and mentally."
-    },
-    {
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "Sat, 28 Nov 2026 00:56:55 GMT",
-      "description": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
-    },
-    {
-      "title": "New Zealand 330 for eight at lunch in second test v India",
-      "link": "https://www.channelnewsasia.com/sport/new-zealand-330-eight-lunch-in-second-test-v-india-6588861",
-      "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 08:25:55 +0800",
+      "published": "Sun, 29 Nov 2026 07:52:52 +0800",
       "description": ""
     },
     {
-      "title": "Jamaica rout Costa Rica to secure Women's World Cup berth",
-      "link": "https://www.channelnewsasia.com/sport/jamaica-rout-costa-rica-secure-womens-world-cup-berth-6588851",
+      "title": "Earthquake, multiple aftershocks rattle Los Angeles",
+      "link": "https://www.channelnewsasia.com/world/los-angeles-earthquake-magnitude-5-6590066",
       "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 08:22:13 +0800",
+      "published": "Sun, 29 Nov 2026 07:19:00 +0800",
       "description": ""
     },
     {
-      "title": "How long does it take to get out of shape? Here's what happens when you take a break from exercise",
-      "link": "https://www.channelnewsasia.com/wellness/exercise-fitness-break-6569671",
+      "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
+      "link": "https://www.channelnewsasia.com/sport/kabayel-makes-quick-work-hysa-retain-wbc-heavyweight-belt-6590016",
       "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 08:16:44 +0800",
-      "description": "Everyone misses workouts here and there. We asked experts what to expect after a break."
-    },
-    {
-      "title": "Why I walked over 200km across Spain in 9 days after burning out at work",
-      "link": "https://www.channelnewsasia.com/travel/spain-camino-de-santiago-walk-career-burnout-6562446",
-      "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 08:14:40 +0800",
-      "description": "A panic attack and a mid-career crisis led this writer to set off on this long, arduous walk. What did he learn in the end?&nbsp;"
-    },
-    {
-      "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-      "link": "https://www.channelnewsasia.com/business/us-black-friday-online-sales-cross-13-billion-adobe-says-6588836",
-      "source": "CNA Singapore",
-      "published": "Sat, 28 Nov 2026 08:06:42 +0800",
+      "published": "Sun, 29 Nov 2026 06:44:41 +0800",
       "description": ""
     },
     {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Sat, 28 Nov 2026 00:00:00 GMT",
-      "description": "“Given my age, I never make a major new purchase without thinking about the future.”"
+      "published": "Sat, 28 Nov 2026 22:30:00 GMT",
+      "description": "“Our financial and healthcare situation has become increasingly concerning.”"
     },
     {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "Fri, 27 Nov 2026 23:30:00 GMT",
-      "description": "Doing nothing and maintaining an even temperament is often the work of gods."
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published": "Sat, 28 Nov 2026 22:28:01 +0000",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+    },
+    {
+      "title": "Sosa seals Palmeiras' fourth Libertadores crown with win over Estudiantes",
+      "link": "https://www.channelnewsasia.com/sport/sosa-seals-palmeiras-fourth-libertadores-crown-win-over-estudiantes-6589946",
+      "source": "CNA Singapore",
+      "published": "Sun, 29 Nov 2026 06:20:17 +0800",
+      "description": ""
+    },
+    {
+      "title": "Real Madrid suffer shock home defeat by Alaves as Bellingham sees red",
+      "link": "https://www.channelnewsasia.com/sport/real-madrid-suffer-shock-home-defeat-alaves-bellingham-sees-red-6589951",
+      "source": "CNA Singapore",
+      "published": "Sun, 29 Nov 2026 06:19:29 +0800",
+      "description": ""
     }
   ]
 }
