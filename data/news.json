@@ -1,100 +1,135 @@
 {
-  "updated_sgt": "2026-12-12 18:26 SGT",
-  "updated_iso": "2026-12-12T18:26:42.479153+08:00",
+  "updated_sgt": "2026-12-13 16:23 SGT",
+  "updated_iso": "2026-12-13T16:23:59.952049+08:00",
   "categories": {
     "World": [
       {
-        "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Sat, 12 Dec 2026 07:42:08 GMT",
-        "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+        "published": "Sun, 13 Dec 2026 04:13:21 GMT",
+        "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "title": "Escaped tiger recaptured alive in India after a week on loose",
+        "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Sat, 12 Dec 2026 07:37:42 GMT",
-        "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+        "published": "Sun, 13 Dec 2026 02:25:54 GMT",
+        "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
       },
       {
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Sat, 12 Dec 2026 06:02:14 GMT",
-        "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+        "published": "Sun, 13 Dec 2026 00:13:23 GMT",
+        "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
       },
       {
-        "title": "Senate passes funding bill to avert US government shutdown",
-        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Sat, 12 Dec 2026 03:54:14 GMT",
-        "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        "published": "Sun, 13 Dec 2026 00:02:27 GMT",
+        "description": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+      },
+      {
+        "title": "500 applications and no luck: A top student's battle to find a job in China",
+        "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 22:59:55 GMT",
+        "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+      },
+      {
+        "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 19:36:43 GMT",
+        "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
+      },
+      {
+        "title": "Belgium's prime minister resigns after failed budget negotiations",
+        "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 19:03:04 GMT",
+        "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
       },
       {
         "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
         "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Sat, 12 Dec 2026 01:25:30 GMT",
+        "published": "Sat, 12 Dec 2026 14:21:38 GMT",
         "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
       },
       {
-        "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-        "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+        "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+        "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 19:32:10 GMT",
-        "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
+        "published": "Sat, 12 Dec 2026 13:56:31 GMT",
+        "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
       },
       {
-        "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-        "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 17:48:41 GMT",
-        "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
-      },
-      {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 17:03:26 GMT",
-        "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
-      },
-      {
-        "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-        "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 15:11:21 GMT",
-        "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
-      },
-      {
-        "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-        "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 12:32:25 GMT",
-        "description": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+        "published": "Sat, 12 Dec 2026 12:44:39 GMT",
+        "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
       }
     ],
     "Finance": [
       {
-        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-        "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+        "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+        "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
         "source": "CNBC Finance",
-        "published": "Sat, 12 Dec 2026 06:00:01 GMT",
-        "description": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow."
+        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
+        "description": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks."
       },
       {
-        "title": "A pro-business mayor is shaking up France’s presidential race",
-        "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+        "title": "Auto industry slump gives booming defense sector a hiring boost",
+        "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
         "source": "CNBC Finance",
-        "published": "Sat, 12 Dec 2026 06:00:01 GMT",
-        "description": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\""
+        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
+        "description": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC."
       },
       {
-        "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-        "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "title": "Trump signs funding bill to avoid government shutdown",
+        "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
         "source": "CNBC Finance",
-        "published": "Sat, 12 Dec 2026 02:05:02 GMT",
-        "description": "The government funding bill will extend funding at current levels through March 2027."
+        "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+        "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March."
+      },
+      {
+        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 12 Dec 2026 20:28:14 GMT",
+        "description": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida."
+      },
+      {
+        "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+        "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 12 Dec 2026 18:20:23 GMT",
+        "description": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing."
+      },
+      {
+        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+        "description": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve."
+      },
+      {
+        "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+        "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 12 Dec 2026 13:00:01 GMT",
+        "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home."
+      },
+      {
+        "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+        "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+        "source": "CNBC Finance",
+        "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+        "description": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals."
       },
       {
         "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -104,49 +139,70 @@
         "description": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO."
       },
       {
-        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-        "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 11 Dec 2026 21:43:24 GMT",
-        "description": "The agency first cleared Foundayo for weight management in April."
-      },
-      {
-        "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-        "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 11 Dec 2026 21:42:31 GMT",
-        "description": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know."
-      },
-      {
         "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
         "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
         "source": "CNBC Finance",
         "published": "Fri, 11 Dec 2026 21:41:41 GMT",
         "description": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group."
-      },
-      {
-        "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-        "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 11 Dec 2026 18:05:32 GMT",
-        "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine."
-      },
-      {
-        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 11 Dec 2026 15:29:07 GMT",
-        "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation."
-      },
-      {
-        "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-        "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-        "source": "CNBC Finance",
-        "published": "Fri, 11 Dec 2026 12:59:15 GMT",
-        "description": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people."
       }
     ],
     "Technology": [
+      {
+        "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+        "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 22:10:44 +0000",
+        "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir."
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+        "description": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+      },
+      {
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 20:00:00 +0000",
+        "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
+      },
+      {
+        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 18:06:17 +0000",
+        "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve."
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+        "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+        "description": "OpenAI reportedly missed most of its revenue targets in November."
+      },
+      {
+        "title": "The best apps for tracking your reading and discovering new books",
+        "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 16:35:55 +0000",
+        "description": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you."
+      },
+      {
+        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+        "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+        "source": "TechCrunch",
+        "published": "Sat, 12 Dec 2026 16:12:00 +0000",
+        "description": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed."
+      },
       {
         "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
         "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -160,78 +216,43 @@
         "source": "TechCrunch",
         "published": "Fri, 11 Dec 2026 20:57:05 +0000",
         "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-      },
-      {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 18:35:40 +0000",
-        "description": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
-      },
-      {
-        "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-        "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 17:45:13 +0000",
-        "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people."
-      },
-      {
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-        "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-      },
-      {
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 16:05:06 +0000",
-        "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough"
-      },
-      {
-        "title": "Jensen Huang had another bad day in Congress",
-        "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 15:59:27 +0000",
-        "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-      },
-      {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-        "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-      },
-      {
-        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-        "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 06:13:00 +0000",
-        "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up."
-      },
-      {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "source": "TechCrunch",
-        "published": "Fri, 11 Dec 2026 00:55:42 +0000",
-        "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
       }
     ],
     "Crypto": [
       {
-        "title": "Stablecoin Rewards Face a New Test at the FDIC",
-        "link": "https://bitcoinist.com/fdic-stablecoin-rewards/",
+        "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
+        "link": "https://bitcoinist.com/arthur-hayes-hype-ena-uni/",
         "source": "Bitcoinist",
-        "published": "Thu, 10 Dec 2026 19:07:22 +0000",
-        "description": "The FDIC's stablecoin rules could give crypto exchanges more flexibility over customer rewards without lifting the GENIUS Act's ban on issuer-paid interest."
+        "published": "Sun, 13 Dec 2026 07:55:30 +0000",
+        "description": "A wallet linked to Arthur Hayes has received $2.6 million in HYPE, ENA and UNI, with Ethena accounting for the largest share of incoming transfers."
       },
       {
-        "title": "Bitcoin Supply in Loss Hits 11 Year High, With 12 Million BTC Underwater",
-        "link": "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/",
+        "title": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
+        "link": "https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/",
         "source": "Bitcoinist",
-        "published": "Thu, 10 Dec 2026 18:20:27 +0000",
-        "description": "Bitcoin supply in loss reached 61.2% before easing to 53.4%. Historical comparisons and fresh realized-loss data show why the rebound alone is not enough to confirm a bottom."
+        "published": "Sun, 13 Dec 2026 03:58:13 +0000",
+        "description": "Bitcoin long liquidations have approached $10 billion this quarter. Despite billions in forced closures, renewed futures exposure raises questions about whether the worst is behind Bitcoin."
+      },
+      {
+        "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
+        "link": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+        "source": "Bitcoinist",
+        "published": "Sun, 13 Dec 2026 03:37:13 +0000",
+        "description": "Bitcoin spot demand has climbed to around 500,000 BTC, but weakness in the futures market and mixed ETF flows complicate the recovery."
+      },
+      {
+        "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+        "link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+        "source": "Bitcoinist",
+        "published": "Sun, 13 Dec 2026 02:25:52 +0000",
+        "description": "Binance's Bitcoin futures exposure relative to realized cap has dropped to its lowest level since June 2022. Wider futures data shows why the market is not necessarily out of trouble."
+      },
+      {
+        "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
+        "link": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
+        "source": "Bitcoinist",
+        "published": "Sun, 13 Dec 2026 01:48:42 +0000",
+        "description": "Binance recorded a reported average of 1,131 BTC in daily short liquidations over seven days. Nearly 8,000 BTC in forced closures raises questions over how much of Bitcoin’s rebound can last."
       },
       {
         "title": "KuCoin Lists PREDICT Token After Binance’s 42-Day Delay",
@@ -253,174 +274,174 @@
         "source": "Bitcoinist",
         "published": "Fri, 11 Dec 2026 08:04:18 +0000",
         "description": "Bitcoin's long-term holder inflows to Binance average around 1,700 BTC a day over the past year. The latest daily reading shown is much lower, and five-year-old deposits have slowed from their early D"
-      },
-      {
-        "title": "Bitcoin Price Drops Below $47,000 in Global AI Stock Sell Off",
-        "link": "https://bitcoinist.com/bitcoin-price-ai-stock-selloff/",
-        "source": "Bitcoinist",
-        "published": "Fri, 11 Dec 2026 06:44:40 +0000",
-        "description": "Bitcoin traded below $47,000 on Friday as concerns over AI financing and rising interest rates hit global markets. Japan’s Nikkei closed down 3.76%."
-      },
-      {
-        "title": "Bitcoin Long Liquidations Top $220 Million on 3x ETF Launch Day",
-        "link": "https://bitcoinist.com/bitcoin-long-liquidations-bith-etf/",
-        "source": "Bitcoinist",
-        "published": "Fri, 11 Dec 2026 03:10:04 +0000",
-        "description": "Bitcoin traders faced another wave of liquidations on the day BITH was listed. The new 3x Bitcoin ETF brings additional risks to an already volatile market."
-      },
-      {
-        "title": "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?",
-        "link": "https://bitcoinist.com/ledger-wallet-security-alert/",
-        "source": "Bitcoinist",
-        "published": "Fri, 11 Dec 2026 02:40:15 +0000",
-        "description": "A possible security flaw has raised concerns about Ledger Bitcoin Taproot accounts. The scope and affected software versions have not been confirmed."
       }
     ],
     "Markets": [
       {
-        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Sat, 12 Dec 2026 02:30:00 GMT",
-        "description": "“He was with a man in a black suit, asking her to sign a document.”"
-      },
-      {
         "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
         "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Sat, 12 Dec 2026 02:01:00 GMT",
+        "published": "Sat, 12 Dec 2026 23:00:00 GMT",
         "description": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+      },
+      {
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 22:45:00 GMT",
+        "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+      },
+      {
+        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+        "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+        "description": "“I finally decided on two separate brokerage accounts.”"
+      },
+      {
+        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 19:50:00 GMT",
+        "description": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
+      },
+      {
+        "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+        "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 19:16:00 GMT",
+        "description": "The case against converting disregards an expiring tax break and what tax rates may be in the future"
+      },
+      {
+        "title": "These investors didn’t blink when their retirement accounts fell 30%",
+        "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 18:41:00 GMT",
+        "description": "Lessons about whether to “sell or stay” as prices fall off a cliff."
+      },
+      {
+        "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+        "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 18:28:00 GMT",
+        "description": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules."
+      },
+      {
+        "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+        "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Sat, 12 Dec 2026 17:57:00 GMT",
+        "description": "There are a few things to watch for when you are the beneficiary of a Roth."
       },
       {
         "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
         "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Sat, 12 Dec 2026 01:31:00 GMT",
+        "published": "Sat, 12 Dec 2026 17:45:00 GMT",
         "description": "“My wife loves it and calls it her happy place.”"
       },
       {
-        "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-        "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+        "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+        "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Sat, 12 Dec 2026 01:02:00 GMT",
-        "description": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much."
-      },
-      {
-        "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-        "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 22:33:00 GMT",
-        "description": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase."
-      },
-      {
-        "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-        "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 22:27:00 GMT",
-        "description": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028."
-      },
-      {
-        "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-        "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 22:23:00 GMT",
-        "description": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American "
-      },
-      {
-        "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-        "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 22:08:00 GMT",
-        "description": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia."
-      },
-      {
-        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 22:00:00 GMT",
-        "description": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
-      },
-      {
-        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-        "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 21:41:00 GMT",
-        "description": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked"
+        "published": "Sat, 12 Dec 2026 17:27:00 GMT",
+        "description": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”"
       }
     ],
     "Singapore": [
       {
-        "title": "'Shadow of myself': Kyrgios returns from ban for cocaine use",
-        "link": "https://www.channelnewsasia.com/sport/shadow-myself-kyrgios-returns-ban-cocaine-use-6711931",
+        "title": "Marsh retiring from IPL for family reasons",
+        "link": "https://www.channelnewsasia.com/sport/marsh-retiring-ipl-family-reasons-6712846",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 18:04:34 +0800",
+        "published": "Sun, 13 Dec 2026 15:16:06 +0800",
         "description": ""
       },
       {
-        "title": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
-        "link": "https://www.channelnewsasia.com/sport/stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship-6711921",
+        "title": "GPS' landslide win in state polls hands Sarawak greater leverage in Putrajaya talks, GE16 arithmetic",
+        "link": "https://www.channelnewsasia.com/asia/sarawak-state-election-gps-landslide-win-putrajaya-6712781",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 18:00:16 +0800",
+        "published": "Sun, 13 Dec 2026 14:40:16 +0800",
+        "description": "Experts however caution that moving forward, managing internal cohesion, leadership succession and democratic accountability remains a challenge."
+      },
+      {
+        "title": "Serbia holds national mourning for victims of factory blasts",
+        "link": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
+        "source": "CNA Singapore",
+        "published": "Sun, 13 Dec 2026 14:35:33 +0800",
         "description": ""
       },
       {
-        "title": "Inter Milan defender Bisseck suffers minor injuries in road accident-report",
-        "link": "https://www.channelnewsasia.com/sport/inter-milan-defender-bisseck-suffers-minor-injuries-in-road-accident-report-6711911",
+        "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+        "link": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 17:56:54 +0800",
+        "published": "Sun, 13 Dec 2026 12:56:31 +0800",
+        "description": "“The threats of aggression against Cuba are real and growing,” Cuban President Miguel Diaz-Canel said&nbsp;on Saturday (Dec 12)."
+      },
+      {
+        "title": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
+        "link": "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726",
+        "source": "CNA Singapore",
+        "published": "Sun, 13 Dec 2026 12:40:00 +0800",
+        "description": "Fine dust pollution exceeded Thailand’s safety threshold of 37.5 micrograms per cubic metre in several Bangkok districts on Sunday (Dec 13), including areas popular with shoppers and tourists, with ai"
+      },
+      {
+        "title": "Draw looms as Australia reach 293-6 at tea on final day",
+        "link": "https://www.channelnewsasia.com/sport/draw-looms-australia-reach-293-6-tea-final-day-6712756",
+        "source": "CNA Singapore",
+        "published": "Sun, 13 Dec 2026 12:34:50 +0800",
         "description": ""
       },
       {
-        "title": "FIA orders Russian Automobile Federation to close offices in Ukraine",
-        "link": "https://www.channelnewsasia.com/sport/fia-orders-russian-automobile-federation-close-offices-in-ukraine-6711906",
+        "title": "Darts-Greaves becomes first woman to whitewash opponent at World Darts Championship",
+        "link": "https://www.channelnewsasia.com/sport/darts-greaves-becomes-first-woman-whitewash-opponent-world-darts-championship-6712656",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 17:52:14 +0800",
+        "published": "Sun, 13 Dec 2026 11:03:40 +0800",
         "description": ""
       },
       {
-        "title": "South Africa fast bowler Ngidi to miss first test against England",
-        "link": "https://www.channelnewsasia.com/sport/south-africa-fast-bowler-ngidi-miss-first-test-against-england-6711901",
+        "title": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
+        "link": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 17:31:38 +0800",
-        "description": ""
+        "published": "Sun, 13 Dec 2026 09:57:29 +0800",
+        "description": "The United States is set to sign a trade agreement with Vietnam at next week's G20 summit, with negotiators also nearing a deal with India, White House officials said. No announcements are expected on"
       },
       {
-        "title": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip",
-        "link": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+        "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+        "link": "https://www.channelnewsasia.com/world/milwaukee-mosque-leaders-praise-sacrifice-man-killed-gunman-6712586",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 16:59:00 +0800",
-        "description": "The link connects Port Klang on Malaysia's west coast with Kota Bharu in the northeastern state of Kelantan.&nbsp;Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu."
+        "published": "Sun, 13 Dec 2026 09:19:00 +0800",
+        "description": "The mosque's leaders hailed 21-year-old David Alston, known to others by his Muslim name, Dawud, for rushing towards the gunman and saving the lives of the dozens of people inside getting ready for pr"
       },
       {
-        "title": "Meet three conservationists protecting our oceans with support from Rolex",
-        "link": "https://www.channelnewsasia.com/luxury/people/rolex-perpetual-planet-ocean-conservation-6711866",
+        "title": "Is there such a thing as too much sleep? What sleeping longer could mean for your health",
+        "link": "https://www.channelnewsasia.com/lifestyle/wellness/too-much-sleep-6599866",
         "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 16:58:10 +0800",
-        "description": "From restoring coral reefs in French Polynesia to educating coastal communities in Indonesia and exploring the deep waters of the Seychelles, their work puts local people at the heart of marine conser"
-      },
-      {
-        "title": "Tearful fans mourn death of Japan's beloved monkey Punch",
-        "link": "https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856",
-        "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 16:10:38 +0800",
-        "description": "Punch captured hearts worldwide with his search for companionship while clutching a soft toy."
-      },
-      {
-        "title": "Around 700 people injured, others killed in Serbian defence facility blast",
-        "link": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
-        "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 15:26:00 +0800",
-        "description": "The explosion in Baric, a southwestern suburb of Serbia's capital Belgrade, sent a ball of flame and a mushroom cloud high into the night sky and was followed by several secondary blasts."
-      },
-      {
-        "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
-        "link": "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801",
-        "source": "CNA Singapore",
-        "published": "Sat, 12 Dec 2026 14:53:40 +0800",
-        "description": "Luigi Mangione allegedly stalked and fatally shot UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024."
+        "published": "Sun, 13 Dec 2026 08:48:42 +0800",
+        "description": "We asked experts whether getting more than the typical seven to nine hours was cause for concern."
       }
     ],
     "US Politics": [
+      {
+        "title": "Burnham says plan will address 'social vandalism' of austerity",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Sun, 13 Dec 2026 03:07:27 GMT",
+        "description": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      },
+      {
+        "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+        "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Sat, 12 Dec 2026 18:40:53 GMT",
+        "description": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
+      },
+      {
+        "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+        "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Sat, 12 Dec 2026 12:37:23 GMT",
+        "description": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday"
+      },
       {
         "title": "Burnham releases list of 54 events showing dealings with Manchester City",
         "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
@@ -441,13 +462,6 @@
         "source": "BBC Politics",
         "published": "Fri, 11 Dec 2026 23:31:35 GMT",
         "description": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\"."
-      },
-      {
-        "title": "Driving tests facing disruption from strike action next week",
-        "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 11 Dec 2026 22:00:53 GMT",
-        "description": "The action could affect a range of driving tests although theory tests will go ahead as normal."
       },
       {
         "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
@@ -471,76 +485,76 @@
         "description": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation."
       },
       {
-        "title": "Women rough sleepers should be offered suitable places, says minister",
-        "link": "https://www.bbc.co.uk/news/articles/c893r2z3e0y0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 11 Dec 2026 15:39:59 GMT",
-        "description": "The homelessness minister says support must be \"meaningful\", after a charity warned of \"pointless\" offers."
-      },
-      {
         "title": "NHS contract with Palantir to cost three times original estimate",
         "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Politics",
         "published": "Fri, 11 Dec 2026 13:44:53 GMT",
         "description": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
-      },
-      {
-        "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-        "link": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 11 Dec 2026 08:48:47 GMT",
-        "description": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises."
       }
     ],
     "Science": [
       {
-        "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+        "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
         "source": "Science Daily",
-        "published": "Thu, 10 Dec 2026 19:59:55 EST",
-        "description": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings sugge"
+        "published": "Sun, 13 Dec 2026 03:11:11 EST",
+        "description": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimp"
       },
       {
-        "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+        "title": "Creatine may help build muscle and strength even without exercise",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
         "source": "Science Daily",
-        "published": "Thu, 10 Dec 2026 08:30:51 EST",
-        "description": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one t"
+        "published": "Sun, 13 Dec 2026 00:47:39 EST",
+        "description": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and di"
       },
       {
-        "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+        "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
         "source": "Science Daily",
-        "published": "Thu, 10 Dec 2026 08:07:21 EST",
-        "description": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable po"
+        "published": "Sat, 12 Dec 2026 21:00:44 EST",
+        "description": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is"
       },
       {
-        "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+        "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
         "source": "Science Daily",
-        "published": "Thu, 10 Dec 2026 07:14:59 EST",
-        "description": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researcher"
+        "published": "Sat, 12 Dec 2026 19:55:40 EST",
+        "description": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspec"
       },
       {
-        "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+        "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
         "source": "Science Daily",
-        "published": "Thu, 10 Dec 2026 07:01:33 EST",
-        "description": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s abili"
+        "published": "Sat, 12 Dec 2026 08:52:12 EST",
+        "description": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infection"
       },
       {
-        "title": "Cannabis may be ruining your sleep without you even realizing it",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+        "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
         "source": "Science Daily",
-        "published": "Fri, 11 Dec 2026 08:44:59 EST",
-        "description": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not noti"
+        "published": "Sat, 12 Dec 2026 08:45:03 EST",
+        "description": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the "
       },
       {
-        "title": "AI beats humans at creative writing but has one surprising weakness",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+        "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
         "source": "Science Daily",
-        "published": "Fri, 11 Dec 2026 07:54:29 EST",
-        "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieve"
+        "published": "Sat, 12 Dec 2026 08:36:16 EST",
+        "description": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain"
+      },
+      {
+        "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+        "source": "Science Daily",
+        "published": "Sat, 12 Dec 2026 08:10:49 EST",
+        "description": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole"
+      },
+      {
+        "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+        "source": "Science Daily",
+        "published": "Sat, 12 Dec 2026 07:54:50 EST",
+        "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just"
       },
       {
         "title": "Earth may owe its existence to giant magnetic storms on dying stars",
@@ -548,20 +562,6 @@
         "source": "Science Daily",
         "published": "Fri, 11 Dec 2026 06:19:31 EST",
         "description": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the gala"
-      },
-      {
-        "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-        "source": "Science Daily",
-        "published": "Fri, 11 Dec 2026 00:25:45 EST",
-        "description": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate f"
-      },
-      {
-        "title": "After eight years in space, two spacecraft make history at Mercury",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-        "source": "Science Daily",
-        "published": "Fri, 11 Dec 2026 00:11:18 EST",
-        "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprece"
       }
     ]
   },
@@ -571,74 +571,74 @@
   },
   "top10": [
     {
-      "title": "'Shadow of myself': Kyrgios returns from ban for cocaine use",
-      "link": "https://www.channelnewsasia.com/sport/shadow-myself-kyrgios-returns-ban-cocaine-use-6711931",
+      "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
+      "link": "https://bitcoinist.com/arthur-hayes-hype-ena-uni/",
+      "source": "Bitcoinist",
+      "published": "Sun, 13 Dec 2026 07:55:30 +0000",
+      "description": "A wallet linked to Arthur Hayes has received $2.6 million in HYPE, ENA and UNI, with Ethena accounting for the largest share of incoming transfers."
+    },
+    {
+      "title": "Marsh retiring from IPL for family reasons",
+      "link": "https://www.channelnewsasia.com/sport/marsh-retiring-ipl-family-reasons-6712846",
       "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 18:04:34 +0800",
+      "published": "Sun, 13 Dec 2026 15:16:06 +0800",
       "description": ""
     },
     {
-      "title": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
-      "link": "https://www.channelnewsasia.com/sport/stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship-6711921",
+      "title": "GPS' landslide win in state polls hands Sarawak greater leverage in Putrajaya talks, GE16 arithmetic",
+      "link": "https://www.channelnewsasia.com/asia/sarawak-state-election-gps-landslide-win-putrajaya-6712781",
       "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 18:00:16 +0800",
+      "published": "Sun, 13 Dec 2026 14:40:16 +0800",
+      "description": "Experts however caution that moving forward, managing internal cohesion, leadership succession and democratic accountability remains a challenge."
+    },
+    {
+      "title": "Serbia holds national mourning for victims of factory blasts",
+      "link": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
+      "source": "CNA Singapore",
+      "published": "Sun, 13 Dec 2026 14:35:33 +0800",
       "description": ""
     },
     {
-      "title": "Inter Milan defender Bisseck suffers minor injuries in road accident-report",
-      "link": "https://www.channelnewsasia.com/sport/inter-milan-defender-bisseck-suffers-minor-injuries-in-road-accident-report-6711911",
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "source": "CNBC Finance",
+      "published": "Sun, 13 Dec 2026 06:00:01 GMT",
+      "description": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks."
+    },
+    {
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "source": "CNBC Finance",
+      "published": "Sun, 13 Dec 2026 06:00:01 GMT",
+      "description": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC."
+    },
+    {
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+      "link": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
       "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 17:56:54 +0800",
+      "published": "Sun, 13 Dec 2026 12:56:31 +0800",
+      "description": "“The threats of aggression against Cuba are real and growing,” Cuban President Miguel Diaz-Canel said&nbsp;on Saturday (Dec 12)."
+    },
+    {
+      "title": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
+      "link": "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726",
+      "source": "CNA Singapore",
+      "published": "Sun, 13 Dec 2026 12:40:00 +0800",
+      "description": "Fine dust pollution exceeded Thailand’s safety threshold of 37.5 micrograms per cubic metre in several Bangkok districts on Sunday (Dec 13), including areas popular with shoppers and tourists, with ai"
+    },
+    {
+      "title": "Draw looms as Australia reach 293-6 at tea on final day",
+      "link": "https://www.channelnewsasia.com/sport/draw-looms-australia-reach-293-6-tea-final-day-6712756",
+      "source": "CNA Singapore",
+      "published": "Sun, 13 Dec 2026 12:34:50 +0800",
       "description": ""
     },
     {
-      "title": "FIA orders Russian Automobile Federation to close offices in Ukraine",
-      "link": "https://www.channelnewsasia.com/sport/fia-orders-russian-automobile-federation-close-offices-in-ukraine-6711906",
-      "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 17:52:14 +0800",
-      "description": ""
-    },
-    {
-      "title": "South Africa fast bowler Ngidi to miss first test against England",
-      "link": "https://www.channelnewsasia.com/sport/south-africa-fast-bowler-ngidi-miss-first-test-against-england-6711901",
-      "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 17:31:38 +0800",
-      "description": ""
-    },
-    {
-      "title": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
-      "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 16:59:00 +0800",
-      "description": "The link connects Port Klang on Malaysia's west coast with Kota Bharu in the northeastern state of Kelantan.&nbsp;Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu."
-    },
-    {
-      "title": "Meet three conservationists protecting our oceans with support from Rolex",
-      "link": "https://www.channelnewsasia.com/luxury/people/rolex-perpetual-planet-ocean-conservation-6711866",
-      "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 16:58:10 +0800",
-      "description": "From restoring coral reefs in French Polynesia to educating coastal communities in Indonesia and exploring the deep waters of the Seychelles, their work puts local people at the heart of marine conser"
-    },
-    {
-      "title": "Tearful fans mourn death of Japan's beloved monkey Punch",
-      "link": "https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856",
-      "source": "CNA Singapore",
-      "published": "Sat, 12 Dec 2026 16:10:38 +0800",
-      "description": "Punch captured hearts worldwide with his search for companionship while clutching a soft toy."
-    },
-    {
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Politics",
-      "published": "Sat, 12 Dec 2026 08:06:20 GMT",
-      "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
-    },
-    {
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published": "Sat, 12 Dec 2026 07:42:08 GMT",
-      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+      "published": "Sun, 13 Dec 2026 04:13:21 GMT",
+      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
     }
   ]
 }
