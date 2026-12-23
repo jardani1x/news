@@ -1,446 +1,488 @@
 {
-  "updated_sgt": "2026-12-22 09:59 SGT",
-  "updated_iso": "2026-12-22T09:59:15.637364+08:00",
+  "updated_sgt": "2026-12-23 08:13 SGT",
+  "updated_iso": "2026-12-23T08:13:20.017896+08:00",
   "categories": {
     "World": [
       {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 23:41:27 GMT",
+        "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      },
+      {
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 22:17:03 GMT",
+        "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      },
+      {
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 21:32:03 GMT",
+        "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+      },
+      {
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+        "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+      },
+      {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+        "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+      },
+      {
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 17:58:06 GMT",
+        "description": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+      },
+      {
+        "title": "Houthis and Yemen government trade blame after strike kills 17",
+        "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+        "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
+      },
+      {
+        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+        "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+      },
+      {
+        "title": "China and EU criticise US move to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 01:35:15 GMT",
-        "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+        "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+        "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
       },
       {
-        "title": "Why Canada is asking citizens to keep cash on hand",
-        "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 23:02:47 GMT",
-        "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
-      },
-      {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 22:46:57 GMT",
-        "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-      },
-      {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 22:44:35 GMT",
-        "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
-      },
-      {
-        "title": "Two polar bears killed in Iceland after rare sighting in country",
-        "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 18:58:37 GMT",
-        "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-      },
-      {
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 18:35:49 GMT",
-        "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-      },
-      {
-        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-        "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 17:59:27 GMT",
-        "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
-      },
-      {
-        "title": "Greenland's PM says plan made in case he was seized by US",
-        "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 16:47:35 GMT",
-        "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
-      },
-      {
-        "title": "European investigators to help Serbia establish cause of deadly explosion",
-        "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 13:08:30 GMT",
-        "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
-      },
-      {
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 00:12:22 GMT",
-        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
+        "published": "Tue, 22 Dec 2026 12:57:35 GMT",
+        "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
       }
     ],
     "Finance": [
       {
-        "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-        "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
         "source": "CNBC Finance",
-        "published": "Tue, 22 Dec 2026 01:14:14 GMT",
-        "description": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
+        "published": "Tue, 22 Dec 2026 23:45:21 GMT",
+        "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
       },
       {
-        "title": "Nike ends lifetime deal with Kevin Durant",
-        "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+        "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+        "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
         "source": "CNBC Finance",
-        "published": "Tue, 22 Dec 2026 00:41:06 GMT",
-        "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
+        "published": "Tue, 22 Dec 2026 23:24:32 GMT",
+        "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors."
       },
       {
-        "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-        "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
         "source": "CNBC Finance",
-        "published": "Sun, 20 Dec 2026 18:18:29 GMT",
-        "description": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million."
+        "published": "Tue, 22 Dec 2026 22:38:03 GMT",
+        "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China."
       },
       {
-        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-        "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+        "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+        "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 23:37:11 GMT",
-        "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it."
+        "published": "Tue, 22 Dec 2026 21:20:44 GMT",
+        "description": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster."
       },
       {
-        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+        "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 22:08:11 GMT",
-        "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
+        "published": "Tue, 22 Dec 2026 18:44:50 GMT",
+        "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January."
       },
       {
-        "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-        "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+        "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 21:07:17 GMT",
-        "description": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week."
+        "published": "Tue, 22 Dec 2026 18:18:48 GMT",
+        "description": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit."
       },
       {
-        "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-        "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+        "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+        "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 21:04:44 GMT",
-        "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares."
+        "published": "Tue, 22 Dec 2026 17:22:19 GMT",
+        "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation."
       },
       {
-        "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-        "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+        "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+        "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 18:45:08 GMT",
-        "description": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out."
+        "published": "Tue, 22 Dec 2026 17:03:30 GMT",
+        "description": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor."
       },
       {
-        "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-        "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+        "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+        "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 15:09:00 GMT",
-        "description": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff."
+        "published": "Tue, 22 Dec 2026 16:46:50 GMT",
+        "description": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts."
       },
       {
-        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+        "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+        "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
         "source": "CNBC Finance",
-        "published": "Mon, 21 Dec 2026 14:37:49 GMT",
-        "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager."
+        "published": "Tue, 22 Dec 2026 13:12:44 GMT",
+        "description": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country."
       }
     ],
     "Technology": [
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+        "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 20:43:51 +0000",
+        "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+      },
+      {
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 20:30:12 +0000",
+        "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
+      },
+      {
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 17:21:13 +0000",
+        "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 16:41:50 +0000",
+        "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+      },
+      {
+        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 16:36:21 +0000",
+        "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators."
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 15:45:15 +0000",
+        "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+      },
+      {
+        "title": "Are we in the middle of the next crypto war?",
+        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+        "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
+      },
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch",
+        "published": "Tue, 22 Dec 2026 13:33:18 +0000",
+        "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+      },
       {
         "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
         "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
         "source": "TechCrunch",
         "published": "Mon, 21 Dec 2026 21:55:48 +0000",
         "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-      },
-      {
-        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-        "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 21:46:02 +0000",
-        "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
-      },
-      {
-        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 21:41:00 +0000",
-        "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
-      },
-      {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 21:35:40 +0000",
-        "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-      },
-      {
-        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-        "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 21:31:09 +0000",
-        "description": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
-      },
-      {
-        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 20:14:47 +0000",
-        "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-      },
-      {
-        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 19:30:00 +0000",
-        "description": "Pricing will remain the same for both models."
-      },
-      {
-        "title": "Another AI employee leaves Google over frontier pacing concerns",
-        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 18:13:37 +0000",
-        "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
-      },
-      {
-        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 18:05:35 +0000",
-        "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-      },
-      {
-        "title": "Proton takes on Google Translate with a privacy-focused translation service",
-        "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-        "source": "TechCrunch",
-        "published": "Mon, 21 Dec 2026 17:42:29 +0000",
-        "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
       }
     ],
     "Crypto": [
       {
-        "title": "Sei Approves Quantum Upgrade Without Forcing Holders to Move Funds",
-        "link": "https://bitcoinist.com/sei-quantum-upgrade-wallet-addresses/",
+        "title": "Altcoins Are Beating Bitcoin for All the Wrong Reasons. Is Altseason Still Coming?",
+        "link": "https://bitcoinist.com/altcoin-season-bitcoin-rally/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 20:25:12 +0000",
-        "description": "Sei’s plan lets holders keep the same address and balance. A successful test deposit could still hide a problem when it’s time to spend."
+        "published": "Tue, 22 Dec 2026 19:40:09 +0000",
+        "description": "Altcoins beat Bitcoin during the selloff. Buyers who waited for the December 5 low got a different result, and most new altcoin fund money went to Ether."
       },
       {
-        "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
-        "link": "https://bitcoinist.com/coinbase-vendor-breach-id-numbers-selfies/",
+        "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
+        "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 20:02:03 +0000",
-        "description": "A former ID checker exposed links to customers’ photos. The exchange has moved new checks elsewhere, leaving questions about the records already on file."
+        "published": "Tue, 22 Dec 2026 18:45:57 +0000",
+        "description": "Only 10 of 576 five-minute XRP candles closed above $0.80 over the weekend. Buyers now have to defend last week’s low near $0.72."
       },
       {
-        "title": "Stellar Has $6 Billion in Tokenized Assets but XLM Still Can’t Hold $0.12",
-        "link": "https://bitcoinist.com/xlm-price-stellar-tokenized-assets/",
+        "title": "BNC Stock Jumps 12% on First Day YZi Labs Can Buy More Shares",
+        "link": "https://bitcoinist.com/bnc-stock-yzi-labs-share-purchases/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 19:05:10 +0000",
-        "description": "XLM closed above $0.12 just once last week. A million new Stellar accounts could do more for token demand than another billion dollars in an existing fund."
+        "published": "Tue, 22 Dec 2026 16:55:51 +0000",
+        "description": "BNC stock broke above $2.80 on heavy volume. YZi Labs has permission to buy up to 487,744 shares, but the filings leave the identity of Tuesday’s buyers open."
       },
       {
-        "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
-        "link": "https://bitcoinist.com/solana-price-prediction-60-december/",
+        "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
+        "link": "https://bitcoinist.com/bitcoin-etf-holders-40-percent-loss/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 18:13:09 +0000",
-        "description": "SOL gave up $60 again on Sunday. Priced in Bitcoin, it barely moved. That leaves two very different ways for Solana to get back above $60."
+        "published": "Tue, 22 Dec 2026 15:12:49 +0000",
+        "description": "US spot Bitcoin ETFs still hold 85% of their peak Bitcoin balance. BlackRock’s accounts show how much selling that figure can hide."
       },
       {
-        "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
-        "link": "https://bitcoinist.com/xrp-demand-ripple-rlusd-payments/",
+        "title": "1inch Wallet Perps on iOS? How a $100 Bet Can Cost More",
+        "link": "https://bitcoinist.com/1inch-wallet-hyperliquid-perps-ios/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 16:40:30 +0000",
-        "description": "A supplier can receive $1 million in RLUSD without either side buying fresh XRP. The case for XRP gets stronger when the supplier wants another currency."
+        "published": "Tue, 22 Dec 2026 13:08:28 +0000",
+        "description": "A trader puts up $100 and leaves another $200 in reserve. Whether a losing Bitcoin trade can draw on that extra money depends on one setting."
       },
       {
-        "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
-        "link": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
+        "title": "Major Court Ruling: Who Controls Ondo Finance Founder’s $1.1B Fortune?",
+        "link": "https://bitcoinist.com/ondo-finance-founder-nate-allman-estate/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 15:05:36 +0000",
-        "description": "Bitcoin gave up Saturday’s gains. A closer look at Binance shows why counting bullish accounts can give the wrong impression about the biggest bets."
+        "published": "Tue, 22 Dec 2026 10:33:58 +0000",
+        "description": "Nate Allman’s parents stand to inherit equal shares. A Delaware ruling backs his mother, but Ian De Bode still runs the business day to day."
       },
       {
-        "title": "ONDO Price Crashes 18% in 24 Hours on $271 Million in Trades",
-        "link": "https://bitcoinist.com/ondo-price-drops-18-trending/",
+        "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
+        "link": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 11:55:44 +0000",
-        "description": "ONDO fell below $0.18 on a day when trading volume nearly quintupled. Its holders can vote on lending rules, but who gets to choose the CEO?"
+        "published": "Tue, 22 Dec 2026 08:15:52 +0000",
+        "description": "Bitcoin miners confirmed 26,226 more transactions than usual last Christmas. Two sets of exchange records help explain why deposits went the other way."
       },
       {
-        "title": "Pump.fun Scraps Callout Rewards Rule That Favored Selling Early",
-        "link": "https://bitcoinist.com/pump-fun-callout-rewards-rollback/",
+        "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
+        "link": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
         "source": "Bitcoinist",
-        "published": "Mon, 21 Dec 2026 10:55:58 +0000",
-        "description": "Selling a coin stopped the clock on a caller’s score. Pump.fun is going back to a formula that counts gains followers might never see."
+        "published": "Tue, 22 Dec 2026 07:01:11 +0000",
+        "description": "Buyers led Bitcoin trading against Tether on Binance for seven straight days. They still ended the week below the price where they started."
       }
     ],
     "Markets": [
       {
-        "title": "Is it fair to ask a family member for a loan right before Christmas?",
-        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Tue, 22 Dec 2026 01:35:00 GMT",
-        "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
-      },
-      {
         "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
         "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 23:45:00 GMT",
+        "published": "Wed, 23 Dec 2026 00:10:00 GMT",
         "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
+      },
+      {
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Wed, 23 Dec 2026 00:01:00 GMT",
+        "description": "“Her employer does not offer any retirement plan.”"
+      },
+      {
+        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+        "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Tue, 22 Dec 2026 22:45:00 GMT",
+        "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
       },
       {
         "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
         "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 23:35:00 GMT",
+        "published": "Tue, 22 Dec 2026 21:45:00 GMT",
         "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
       },
       {
-        "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-        "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 23:25:00 GMT",
-        "description": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed"
+        "published": "Tue, 22 Dec 2026 21:30:00 GMT",
+        "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
       },
       {
-        "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-        "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+        "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+        "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 22:47:00 GMT",
-        "description": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers"
+        "published": "Tue, 22 Dec 2026 21:18:00 GMT",
+        "description": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke."
       },
       {
-        "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-        "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 22:07:00 GMT",
-        "description": "The House approved an export-controls package after the Senate gave its OK over the weekend."
+        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
       },
       {
-        "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-        "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+        "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+        "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 21:47:00 GMT",
-        "description": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100."
+        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "description": "“We’re both married, and over the decades we’ve raised children.”"
       },
       {
-        "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-        "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+        "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+        "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 21:32:00 GMT",
-        "description": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market."
+        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "description": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches."
       },
       {
-        "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-        "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+        "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+        "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 21:30:00 GMT",
-        "description": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative."
-      },
-      {
-        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-        "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Mon, 21 Dec 2026 20:00:00 GMT",
-        "description": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”"
+        "published": "Tue, 22 Dec 2026 20:19:00 GMT",
+        "description": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year."
       }
     ],
     "Singapore": [
       {
-        "title": "South Korea sees stronger economic growth next year, aims to target inequality",
-        "link": "https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001",
+        "title": "Abs, pecs and modesty tape: Inside Crazy Pulse, Singapore’s first male revue",
+        "link": "https://www.channelnewsasia.com/lifestyle/entertainment/crazy-pulse-singapore-first-male-revue-clarke-quay-6717151",
         "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 09:37:53 +0800",
+        "published": "Wed, 23 Dec 2026 07:28:24 +0800",
+        "description": "Would you pay upwards of S$108 to watch men take their shirts off? CNA Lifestyle’s May Seah checked out the new Clarke Quay nightspot betting big on the female gaze, and found there’s more to the busi"
+      },
+      {
+        "title": "Texas scores legal win in suit over TikTok's parental controls",
+        "link": "https://www.channelnewsasia.com/business/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-6732896",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 07:08:56 +0800",
         "description": ""
       },
       {
-        "title": "MERS cases in China unusual but not alarming, say experts",
-        "link": "https://www.channelnewsasia.com/east-asia/china-mers-cases-unusual-not-alarming-6730346",
+        "title": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final",
+        "link": "https://www.channelnewsasia.com/sport/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final-6732851",
         "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 09:35:51 +0800",
+        "published": "Wed, 23 Dec 2026 06:16:22 +0800",
         "description": ""
       },
       {
-        "title": "Asian shares drift as US chip curb sours AI mood",
-        "link": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
+        "title": "Commentary: Why we need more negative space in our lives",
+        "link": "https://www.channelnewsasia.com/commentary/productivity-hacks-work-busy-multitask-6731876",
         "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 09:30:46 +0800",
+        "published": "Wed, 23 Dec 2026 06:00:00 +0800",
+        "description": "Choosing intentional emptiness over multitasking can give shape to otherwise overly busy days, says Sarah O’Connor for the Financial Times."
+      },
+      {
+        "title": "How charities are adapting to a tougher giving landscape this festive season",
+        "link": "https://www.channelnewsasia.com/singapore/charities-fundraising-festive-season-donations-volunteers-6731546",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 06:00:00 +0800",
+        "description": "Amid cost pressures, growing competition for donations and shifting donor preferences, charities are finding ways to keep the spirit of giving alive in an “increasingly complex” fundraising environmen"
+      },
+      {
+        "title": "Can China tighten party discipline without leaving officials afraid to act?",
+        "link": "https://www.channelnewsasia.com/east-asia/china-party-discipline-leadership-take-initiative-6729261",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 06:00:00 +0800",
+        "description": "Beijing wants officials to take more initiative but analysts say years of tightening party discipline have made them wary of taking risks. Uncertainty over whether honest mistakes will be tolerated an"
+      },
+      {
+        "title": "SpaceX lands Starship upper stage and booster in major advance",
+        "link": "https://www.channelnewsasia.com/world/spacex-starship-recovery-elon-musk-rocket-6732821",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 05:38:00 +0800",
+        "description": "“Today marks the first time in history that an orbital rocket has been recovered in its entirety,” Elon Musk said on X, celebrating the successful recovery after an earlier failed attempt last month."
+      },
+      {
+        "title": "Where to eat in Penang: Restaurants and bars worth a detour from the hawker stalls",
+        "link": "https://www.channelnewsasia.com/luxury/experiences/where-eat-penang-beyond-street-food-6728801",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 05:33:48 +0800",
+        "description": "From a Teochew kitchen on Kimberley Street to a Thai supper club on Campbell Street, here are six places worth a detour from the hawker stalls."
+      },
+      {
+        "title": "Bitcoin rises 6% to $47,580",
+        "link": "https://www.channelnewsasia.com/business/bitcoin-rises-6-47580-6732826",
+        "source": "CNA Singapore",
+        "published": "Wed, 23 Dec 2026 05:29:57 +0800",
         "description": ""
       },
       {
-        "title": "CNA Now: Malaysia's unity government faces turmoil, plus other news as it happens",
-        "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-22-live-blog-6729386",
+        "title": "Trump says his foundation buying Red Cross HQ for White House annex",
+        "link": "https://www.channelnewsasia.com/world/trump-foundation-red-cross-hq-6732796",
         "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 09:00:23 +0800",
-        "description": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world."
-      },
-      {
-        "title": "Neymar extends Santos contract through 2027",
-        "link": "https://www.channelnewsasia.com/sport/neymar-extends-santos-contract-through-2027-6730916",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 08:38:43 +0800",
-        "description": ""
-      },
-      {
-        "title": "Australia call up spinner Murphy, NZ's Santner available for Boxing Day test",
-        "link": "https://www.channelnewsasia.com/sport/australia-call-up-spinner-murphy-nzs-santner-available-boxing-day-test-6730866",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 07:57:45 +0800",
-        "description": ""
-      },
-      {
-        "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
-        "link": "https://www.channelnewsasia.com/lifestyle/entertainment/lance-henriksen-aliens-actor-millennium-dead-6730401",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 07:55:25 +0800",
-        "description": "He had worked with an enviable roster of directors, including Sidney Lumet, Steven Spielberg, James Cameron, Kathryn Bigelow and Sam Raimi."
-      },
-      {
-        "title": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
-        "link": "https://www.channelnewsasia.com/sport/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-6730861",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 07:50:12 +0800",
-        "description": ""
-      },
-      {
-        "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
-        "link": "https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 07:42:38 +0800",
-        "description": ""
-      },
-      {
-        "title": "The future of moisturisers looks like water – but are they as effective as rich face creams?",
-        "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/watery-moisturisers-vs-rich-face-creams-6591661",
-        "source": "CNA Singapore",
-        "published": "Tue, 22 Dec 2026 07:16:44 +0800",
-        "description": "Can these barely-there formulas really hydrate skin as effectively as rich face creams? Dermatologists and skincare experts weigh in."
+        "published": "Wed, 23 Dec 2026 05:07:00 +0800",
+        "description": "Democrats called the deal “corrupt self-dealing,” while the Red Cross said there was “no legal basis” for the sale."
       }
     ],
     "US Politics": [
       {
-        "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-        "link": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
+        "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+        "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Politics",
-        "published": "Sun, 20 Dec 2026 08:49:42 GMT",
-        "description": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy."
+        "published": "Tue, 22 Dec 2026 20:27:10 GMT",
+        "description": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase."
       },
       {
-        "title": "'Nothing is agreed' on budget following 'successful' talks",
-        "link": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
+        "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+        "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Politics",
-        "published": "Mon, 21 Dec 2026 21:09:44 GMT",
-        "description": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded."
+        "published": "Tue, 22 Dec 2026 17:29:00 GMT",
+        "description": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\"."
       },
       {
-        "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-        "link": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+        "title": "Swinney condemns abuse of staff over NHS Grampian crisis",
+        "link": "https://www.bbc.co.uk/news/articles/c9p881pyzmdgo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Politics",
-        "published": "Mon, 21 Dec 2026 13:49:54 GMT",
-        "description": "The data does not show how many people accepted offers or what they were offered."
+        "published": "Tue, 22 Dec 2026 16:52:07 GMT",
+        "description": "NHS Grampian has dominated headlines since a scathing report was released last month."
+      },
+      {
+        "title": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
+        "link": "https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 13:59:19 GMT",
+        "description": "First Minister Rhun ap Iorwerth has said his government was not consulted before the plan's launch."
+      },
+      {
+        "title": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
+        "link": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 13:59:04 GMT",
+        "description": "The report into his time in the UUP was commissioned after his conviction for child sex offences."
+      },
+      {
+        "title": "PM says smartphones for young children like giving them cigarettes",
+        "link": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 11:33:04 GMT",
+        "description": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones."
+      },
+      {
+        "title": "UK government borrows less than expected in November",
+        "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 10:32:49 GMT",
+        "description": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
+      },
+      {
+        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+        "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 10:12:07 GMT",
+        "description": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
+      },
+      {
+        "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+        "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Politics",
+        "published": "Tue, 22 Dec 2026 08:59:04 GMT",
+        "description": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
       },
       {
         "title": "PM vows to take action after anonymous briefings against the King",
@@ -448,57 +490,22 @@
         "source": "BBC Politics",
         "published": "Mon, 21 Dec 2026 12:58:47 GMT",
         "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords."
-      },
-      {
-        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-        "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Mon, 21 Dec 2026 09:28:34 GMT",
-        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Mon, 21 Dec 2026 09:18:33 GMT",
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim."
-      },
-      {
-        "title": "Controversial park homes fee could be scrapped",
-        "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Mon, 21 Dec 2026 05:59:06 GMT",
-        "description": "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
-      },
-      {
-        "title": "Fresh talks on future of Chagos Islands set for new year",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 18 Dec 2026 19:50:41 GMT",
-        "description": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\"."
-      },
-      {
-        "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-        "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 18 Dec 2026 16:36:56 GMT",
-        "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it."
-      },
-      {
-        "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-        "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Politics",
-        "published": "Fri, 18 Dec 2026 16:03:19 GMT",
-        "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\"."
       }
     ],
     "Science": [
       {
-        "title": "Scientists discover a better way to make materials glow in the dark",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+        "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
         "source": "Science Daily",
-        "published": "Sun, 20 Dec 2026 23:01:18 EST",
-        "description": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new"
+        "published": "Tue, 22 Dec 2026 10:37:12 EST",
+        "description": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potential"
+      },
+      {
+        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+        "source": "Science Daily",
+        "published": "Tue, 22 Dec 2026 08:59:40 EST",
+        "description": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of"
       },
       {
         "title": "These 3 common sleep habits may be quietly aging your brain",
@@ -515,13 +522,6 @@
         "description": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discove"
       },
       {
-        "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-        "source": "Science Daily",
-        "published": "Sun, 20 Dec 2026 08:24:00 EST",
-        "description": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious"
-      },
-      {
         "title": "Two natural molecules could rival Ozempic with fewer side effects",
         "link": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
         "source": "Science Daily",
@@ -529,18 +529,18 @@
         "description": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs "
       },
       {
-        "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+        "title": "This bacteria-powered computer gets more powerful as it grows",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
         "source": "Science Daily",
-        "published": "Sat, 19 Dec 2026 22:56:33 EST",
-        "description": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved m"
+        "published": "Mon, 21 Dec 2026 22:47:23 EST",
+        "description": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional compute"
       },
       {
-        "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+        "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
         "source": "Science Daily",
-        "published": "Mon, 21 Dec 2026 08:00:53 EST",
-        "description": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterio"
+        "published": "Mon, 21 Dec 2026 07:31:27 EST",
+        "description": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies th"
       },
       {
         "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
@@ -571,74 +571,74 @@
   },
   "top10": [
     {
-      "title": "South Korea sees stronger economic growth next year, aims to target inequality",
-      "link": "https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001",
-      "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 09:37:53 +0800",
-      "description": ""
-    },
-    {
-      "title": "MERS cases in China unusual but not alarming, say experts",
-      "link": "https://www.channelnewsasia.com/east-asia/china-mers-cases-unusual-not-alarming-6730346",
-      "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 09:35:51 +0800",
-      "description": ""
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "Tue, 22 Dec 2026 01:35:15 GMT",
-      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Tue, 22 Dec 2026 01:35:00 GMT",
-      "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
+      "published": "Wed, 23 Dec 2026 00:10:00 GMT",
+      "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
     },
     {
-      "title": "Asian shares drift as US chip curb sours AI mood",
-      "link": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
-      "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 09:30:46 +0800",
-      "description": ""
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "Wed, 23 Dec 2026 00:01:00 GMT",
+      "description": "“Her employer does not offer any retirement plan.”"
     },
     {
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
       "source": "CNBC Finance",
-      "published": "Tue, 22 Dec 2026 01:14:14 GMT",
-      "description": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
+      "published": "Tue, 22 Dec 2026 23:45:21 GMT",
+      "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
     },
     {
-      "title": "CNA Now: Malaysia's unity government faces turmoil, plus other news as it happens",
-      "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-22-live-blog-6729386",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "Tue, 22 Dec 2026 23:41:27 GMT",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+      "title": "Abs, pecs and modesty tape: Inside Crazy Pulse, Singapore’s first male revue",
+      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/crazy-pulse-singapore-first-male-revue-clarke-quay-6717151",
       "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 09:00:23 +0800",
-      "description": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world."
+      "published": "Wed, 23 Dec 2026 07:28:24 +0800",
+      "description": "Would you pay upwards of S$108 to watch men take their shirts off? CNA Lifestyle’s May Seah checked out the new Clarke Quay nightspot betting big on the female gaze, and found there’s more to the busi"
     },
     {
-      "title": "Nike ends lifetime deal with Kevin Durant",
-      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
       "source": "CNBC Finance",
-      "published": "Tue, 22 Dec 2026 00:41:06 GMT",
-      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
+      "published": "Tue, 22 Dec 2026 23:24:32 GMT",
+      "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors."
     },
     {
-      "title": "Neymar extends Santos contract through 2027",
-      "link": "https://www.channelnewsasia.com/sport/neymar-extends-santos-contract-through-2027-6730916",
+      "title": "Texas scores legal win in suit over TikTok's parental controls",
+      "link": "https://www.channelnewsasia.com/business/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-6732896",
       "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 08:38:43 +0800",
+      "published": "Wed, 23 Dec 2026 07:08:56 +0800",
       "description": ""
     },
     {
-      "title": "Australia call up spinner Murphy, NZ's Santner available for Boxing Day test",
-      "link": "https://www.channelnewsasia.com/sport/australia-call-up-spinner-murphy-nzs-santner-available-boxing-day-test-6730866",
-      "source": "CNA Singapore",
-      "published": "Tue, 22 Dec 2026 07:57:45 +0800",
-      "description": ""
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "Tue, 22 Dec 2026 22:45:00 GMT",
+      "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
+    },
+    {
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "source": "CNBC Finance",
+      "published": "Tue, 22 Dec 2026 22:38:03 GMT",
+      "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China."
+    },
+    {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "Tue, 22 Dec 2026 22:17:03 GMT",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
     }
   ]
 }
