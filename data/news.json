@@ -1,28 +1,14 @@
 {
-  "updated_sgt": "2026-12-25 07:58 SGT",
-  "updated_iso": "2026-12-25T07:58:07.948858+08:00",
+  "updated_sgt": "2026-12-26 07:45 SGT",
+  "updated_iso": "2026-12-26T07:45:54.357087+08:00",
   "categories": {
     "World": [
       {
-        "title": "Australian mainland set for first white Christmas in 20 years",
-        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 23:45:25 GMT",
-        "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
-      },
-      {
-        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 23:14:29 GMT",
-        "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-      },
-      {
-        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 20:56:02 GMT",
-        "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+        "published": "Thu, 24 Dec 2026 23:14:26 GMT",
+        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
       },
       {
         "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -39,20 +25,6 @@
         "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
       },
       {
-        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-        "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 17:14:35 GMT",
-        "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
-      },
-      {
-        "title": "Belgium's king uses Christmas message to call for end to political crisis",
-        "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 16:58:08 GMT",
-        "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
-      },
-      {
         "title": "Sale of Meta smart glasses banned in Netherlands",
         "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
@@ -60,41 +32,55 @@
         "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
       },
       {
-        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-        "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 15:31:12 GMT",
-        "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+        "published": "Fri, 25 Dec 2026 23:21:36 GMT",
+        "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
       },
       {
-        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-        "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Thu, 24 Dec 2026 14:22:48 GMT",
-        "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+        "published": "Fri, 25 Dec 2026 21:15:05 GMT",
+        "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+      },
+      {
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Fri, 25 Dec 2026 19:26:38 GMT",
+        "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+      },
+      {
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Fri, 25 Dec 2026 16:09:00 GMT",
+        "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      },
+      {
+        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Fri, 25 Dec 2026 00:22:28 GMT",
+        "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
       }
     ],
     "Finance": [
       {
-        "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-        "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+        "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+        "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
         "source": "CNBC Finance",
-        "published": "Wed, 23 Dec 2026 22:19:53 GMT",
-        "description": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
-      },
-      {
-        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-        "source": "CNBC Finance",
-        "published": "Wed, 23 Dec 2026 21:55:01 GMT",
-        "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service."
-      },
-      {
-        "title": "Republicans are losing faith in the economy under Trump, surveys show",
-        "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-        "source": "CNBC Finance",
-        "published": "Wed, 23 Dec 2026 15:03:18 GMT",
-        "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms."
+        "published": "Wed, 23 Dec 2026 16:40:33 GMT",
+        "description": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress."
       },
       {
         "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -102,13 +88,6 @@
         "source": "CNBC Finance",
         "published": "Wed, 23 Dec 2026 13:15:02 GMT",
         "description": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office."
-      },
-      {
-        "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-        "source": "CNBC Finance",
-        "published": "Thu, 24 Dec 2026 23:09:22 GMT",
-        "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
       },
       {
         "title": "Business is booming in the year-round Christmas town",
@@ -144,6 +123,27 @@
         "source": "CNBC Finance",
         "published": "Thu, 24 Dec 2026 13:15:01 GMT",
         "description": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage."
+      },
+      {
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "source": "CNBC Finance",
+        "published": "Fri, 25 Dec 2026 12:00:01 GMT",
+        "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics."
+      },
+      {
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "source": "CNBC Finance",
+        "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+        "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050."
+      },
+      {
+        "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+        "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+        "source": "CNBC Finance",
+        "published": "Fri, 25 Dec 2026 00:22:25 GMT",
+        "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
       }
     ],
     "Technology": [
@@ -160,20 +160,6 @@
         "source": "TechCrunch",
         "published": "Wed, 23 Dec 2026 19:27:01 +0000",
         "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle m"
-      },
-      {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "source": "TechCrunch",
-        "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-        "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
-      },
-      {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "source": "TechCrunch",
-        "published": "Wed, 23 Dec 2026 18:12:10 +0000",
-        "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
       },
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -216,6 +202,20 @@
         "source": "TechCrunch",
         "published": "Thu, 24 Dec 2026 13:45:26 +0000",
         "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
+      },
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "source": "TechCrunch",
+        "published": "Fri, 25 Dec 2026 23:45:00 +0000",
+        "description": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch",
+        "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+        "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
       }
     ],
     "Crypto": [
@@ -241,56 +241,42 @@
         "description": "Hyperliquid beat three chains combined by $9 million in a year. One December day brought in almost that much on a separate measure."
       },
       {
-        "title": "Zcash Jumped 28% in a Day. How Much ZEC Is Really Private?",
-        "link": "https://bitcoinist.com/zcash-privacy-shielded-supply/",
+        "title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
+        "link": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
         "source": "Bitcoinist",
-        "published": "Thu, 24 Dec 2026 14:33:21 +0000",
-        "description": "Nearly 71% of ZEC sits in transparent balances. A designer paying a printer shows how much private activity a balance chart can miss."
+        "published": "Fri, 25 Dec 2026 12:37:12 +0000",
+        "description": "Big Bitcoin wallets added more than 80,000 BTC before Christmas. On Coinbase, the busiest hour of the rally ended below $50,000."
       },
       {
-        "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
-        "link": "https://bitcoinist.com/bitcoin-premium-korea-coinbase-discount/",
+        "title": "Gate Holds $1 Billion in USDT With Just $2.5 Million to Spare",
+        "link": "https://bitcoinist.com/gate-proof-of-reserves-usdt-surplus/",
         "source": "Bitcoinist",
-        "published": "Thu, 24 Dec 2026 13:45:17 +0000",
-        "description": "Bitcoin looked $64.86 cheaper on Coinbase on December 23. Once both quotes were in dollars, the gap was down to $9.79."
+        "published": "Fri, 25 Dec 2026 09:32:04 +0000",
+        "description": "Gate held more than a billion USDT in December. For every 1,000 USDT customers held, it had just 2.53 tokens to spare, down from 116.82 in October."
       },
       {
-        "title": "Chainlink Jumps 10.8% in a Week. Why Are Futures Traders Pulling Back?",
-        "link": "https://bitcoinist.com/chainlink-link-price-open-interest/",
+        "title": "35,864 Dormant Bitcoin Moved in 15 Days. Just 2.3% Hit Exchanges",
+        "link": "https://bitcoinist.com/dormant-bitcoin-exchange-deposits/",
         "source": "Bitcoinist",
-        "published": "Thu, 24 Dec 2026 12:36:17 +0000",
-        "description": "The LINK price rose 10.8% in a week. A million Chainlink workflow runs tell us less about demand than the four hours that took LINK above $8."
+        "published": "Fri, 25 Dec 2026 09:21:52 +0000",
+        "description": "Over 35,000 BTC moved after more than a decade of silence. Only about 825 BTC reached known exchange wallets."
       },
       {
-        "title": "PENGU Price Rebounds 11.6%. Can Everyone Cash Out?",
-        "link": "https://bitcoinist.com/pengu-price-abstract-bridge/",
+        "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
+        "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
         "source": "Bitcoinist",
-        "published": "Thu, 24 Dec 2026 09:23:12 +0000",
-        "description": "The PENGU price rebounded 11.6% from its December 15 low. Holders on Abstract face a separate question about bridge access and a proposed claim."
+        "published": "Fri, 25 Dec 2026 06:14:16 +0000",
+        "description": "A trader can open a $100,000 Ether position without buying ETH. Robinhood Chain gives Arthur Hayes a stronger example of how DeFi could lift demand."
       },
       {
-        "title": "QNT Price Gave Back 76% of a $7.57 Rally in Just Four Hours",
-        "link": "https://bitcoinist.com/qnt-price-four-hour-rally/",
+        "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+        "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
         "source": "Bitcoinist",
-        "published": "Thu, 24 Dec 2026 08:06:40 +0000",
-        "description": "The QNT price jumped $7.57 in four hours and gave back $5.76 in the next four. Spot trading shows why $126.48 has been so hard to hold."
+        "published": "Fri, 25 Dec 2026 05:59:24 +0000",
+        "description": "Sellers led spot trading on Binance for 12 straight hours. XRP still closed above 80 cents in nine of them."
       }
     ],
     "Markets": [
-      {
-        "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-        "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 22:15:00 GMT",
-        "description": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
-      },
-      {
-        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 21:15:00 GMT",
-        "description": "“I have no other income beyond Social Security, which I started receiving at 62.”"
-      },
       {
         "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
         "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
@@ -313,111 +299,125 @@
         "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
       },
       {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 25 Dec 2026 20:30:00 GMT",
+        "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+      },
+      {
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 25 Dec 2026 20:12:00 GMT",
+        "description": "“Her employer does not offer any retirement plan.”"
+      },
+      {
+        "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+        "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 25 Dec 2026 19:15:00 GMT",
+        "description": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
+      },
+      {
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 25 Dec 2026 18:33:00 GMT",
+        "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
+      },
+      {
+        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 25 Dec 2026 13:30:00 GMT",
+        "description": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+      },
+      {
         "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
         "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 20:00:00 GMT",
+        "published": "Fri, 25 Dec 2026 11:30:00 GMT",
         "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
       },
       {
-        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+        "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+        "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 19:30:00 GMT",
-        "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-      },
-      {
-        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-        "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 19:08:00 GMT",
-        "description": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts."
-      },
-      {
-        "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-        "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 18:33:00 GMT",
-        "description": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it."
-      },
-      {
-        "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-        "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 18:24:00 GMT",
-        "description": "Worried about awkward silence? Make small talk with the best of MarketWatch."
+        "published": "Fri, 25 Dec 2026 10:05:00 GMT",
+        "description": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties."
       }
     ],
     "Singapore": [
       {
-        "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-        "link": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606",
+        "title": "Russian missiles target Kyiv after Christmas truce ends",
+        "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
         "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 07:41:17 +0800",
+        "published": "Sat, 26 Dec 2026 07:34:51 +0800",
+        "description": "Moscow had rejected Ukrainian and European calls for the ceasefire to be extended."
+      },
+      {
+        "title": "Want to improve your flexibility? Weightlifting might be the unexpected answer",
+        "link": "https://www.channelnewsasia.com/lifestyle/wellness/strength-training-improves-flexibility-6723996",
+        "source": "CNA Singapore",
+        "published": "Sat, 26 Dec 2026 07:32:18 +0800",
+        "description": "Contrary to outdated “musclebound” stereotypes, science now shows that strength training can make you more limber."
+      },
+      {
+        "title": "Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to support them",
+        "link": "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191",
+        "source": "CNA Singapore",
+        "published": "Sat, 26 Dec 2026 07:31:32 +0800",
+        "description": "Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become"
+      },
+      {
+        "title": "New Zealand win toss, to field in third test v Australia",
+        "link": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
+        "source": "CNA Singapore",
+        "published": "Sat, 26 Dec 2026 07:11:04 +0800",
         "description": ""
       },
       {
-        "title": "Doumbe hands Paul another devastating knockout loss",
-        "link": "https://www.channelnewsasia.com/sport/doumbe-hands-paul-another-devastating-knockout-loss-6736596",
+        "title": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+        "link": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
         "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 07:30:50 +0800",
+        "published": "Sat, 26 Dec 2026 06:09:08 +0800",
+        "description": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group’s home appliance and building materials businesses while making a bigger push into online retail."
+      },
+      {
+        "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+        "link": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+        "source": "CNA Singapore",
+        "published": "Sat, 26 Dec 2026 06:00:00 +0800",
+        "description": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unh"
+      },
+      {
+        "title": "Powered by wind, crafted by hand – inside Singapore's jong boat racing scene",
+        "link": "https://www.channelnewsasia.com/cna-insider/in-pixels/jong-boat-racing-singapore-tradition-heritage-6729186",
+        "source": "CNA Singapore",
+        "published": "Sat, 26 Dec 2026 06:00:00 +0800",
         "description": ""
       },
       {
-        "title": "From Chanel to Polene: 9 handbags we’ll still want to carry in 2027",
-        "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/designer-handbags-2027-chanel-polene-6716851",
+        "title": "Thailand’s dinosaur kingdom: How prehistoric giants could revive the fortunes of the forgotten northeast",
+        "link": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
         "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 07:28:59 +0800",
-        "description": "From revived classics at Chanel, Balenciaga and Loewe to distinctive designs from Polene and Songmont, these nine handbags have an appeal that extends well beyond 2026’s fashion trends."
+        "published": "Sat, 26 Dec 2026 06:00:00 +0800",
+        "description": "Fifty years after Thailand’s first dinosaur discovery, a new wave of fossil finds is drawing international scientific attention and raising hopes for economic opportunities in the country’s rural nort"
       },
       {
-        "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-        "link": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+        "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+        "link": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
         "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 07:08:00 +0800",
-        "description": ""
+        "published": "Sat, 26 Dec 2026 05:36:00 +0800",
+        "description": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian cruise missile."
       },
       {
-        "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-        "link": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
+        "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+        "link": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071",
         "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:47:24 +0800",
-        "description": ""
-      },
-      {
-        "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-        "link": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
-        "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:47:04 +0800",
-        "description": ""
-      },
-      {
-        "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
-        "link": "https://www.channelnewsasia.com/singapore/father-marcus-chew-christmas-youngest-catholic-priest-6735931",
-        "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:00:00 +0800",
-        "description": "Reverend Father Marcus Chew spent much of his 20s training to become a Catholic priest. Now 31, he reflects on the experiences that shaped his decision and the joys and challenges of the life he has c"
-      },
-      {
-        "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
-        "link": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
-        "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:00:00 +0800",
-        "description": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.&nbsp;"
-      },
-      {
-        "title": "Commentary: There’s an underused path to raise happy, resilient kids",
-        "link": "https://www.channelnewsasia.com/commentary/raising-happy-resilient-kids-parenting-tips-psychology-6735756",
-        "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:00:00 +0800",
-        "description": "These strategies, backed by science, can be effective tools in your parenting kit, says this psychology professor."
-      },
-      {
-        "title": "Pakistan’s solar boom sparks ambitions for a homegrown battery industry, but it’s not all sunshine",
-        "link": "https://www.channelnewsasia.com/asia/pakistan-solar-power-storage-battery-assembly-6733506",
-        "source": "CNA Singapore",
-        "published": "Fri, 25 Dec 2026 06:00:00 +0800",
-        "description": "As Pakistanis look to store solar power, local firms are venturing into battery assembly. But competing with cheaper imports and winning customers’ trust could prove challenging."
+        "published": "Sat, 26 Dec 2026 05:04:00 +0800",
+        "description": "Bangladesh tightens border and airport security as Sheikh Hasina plans a return from India despite a death sentence and fresh unrest fears."
       }
     ],
     "US Politics": [
@@ -571,74 +571,74 @@
   },
   "top10": [
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "published": "Fri, 25 Dec 2026 23:45:00 +0000",
+      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+    },
+    {
+      "title": "Russian missiles target Kyiv after Christmas truce ends",
+      "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+      "source": "CNA Singapore",
+      "published": "Sat, 26 Dec 2026 07:34:51 +0800",
+      "description": "Moscow had rejected Ukrainian and European calls for the ceasefire to be extended."
+    },
+    {
+      "title": "Want to improve your flexibility? Weightlifting might be the unexpected answer",
+      "link": "https://www.channelnewsasia.com/lifestyle/wellness/strength-training-improves-flexibility-6723996",
+      "source": "CNA Singapore",
+      "published": "Sat, 26 Dec 2026 07:32:18 +0800",
+      "description": "Contrary to outdated “musclebound” stereotypes, science now shows that strength training can make you more limber."
+    },
+    {
+      "title": "Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to support them",
+      "link": "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191",
+      "source": "CNA Singapore",
+      "published": "Sat, 26 Dec 2026 07:31:32 +0800",
+      "description": "Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
+    },
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published": "Thu, 24 Dec 2026 23:45:25 GMT",
-      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+      "published": "Fri, 25 Dec 2026 23:21:36 GMT",
+      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
     },
     {
-      "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-      "link": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606",
+      "title": "New Zealand win toss, to field in third test v Australia",
+      "link": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
       "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 07:41:17 +0800",
+      "published": "Sat, 26 Dec 2026 07:11:04 +0800",
       "description": ""
     },
     {
-      "title": "Doumbe hands Paul another devastating knockout loss",
-      "link": "https://www.channelnewsasia.com/sport/doumbe-hands-paul-another-devastating-knockout-loss-6736596",
+      "title": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+      "link": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
       "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 07:30:50 +0800",
+      "published": "Sat, 26 Dec 2026 06:09:08 +0800",
+      "description": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group’s home appliance and building materials businesses while making a bigger push into online retail."
+    },
+    {
+      "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+      "link": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+      "source": "CNA Singapore",
+      "published": "Sat, 26 Dec 2026 06:00:00 +0800",
+      "description": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unh"
+    },
+    {
+      "title": "Powered by wind, crafted by hand – inside Singapore's jong boat racing scene",
+      "link": "https://www.channelnewsasia.com/cna-insider/in-pixels/jong-boat-racing-singapore-tradition-heritage-6729186",
+      "source": "CNA Singapore",
+      "published": "Sat, 26 Dec 2026 06:00:00 +0800",
       "description": ""
-    },
-    {
-      "title": "From Chanel to Polene: 9 handbags we’ll still want to carry in 2027",
-      "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/designer-handbags-2027-chanel-polene-6716851",
-      "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 07:28:59 +0800",
-      "description": "From revived classics at Chanel, Balenciaga and Loewe to distinctive designs from Polene and Songmont, these nine handbags have an appeal that extends well beyond 2026’s fashion trends."
-    },
-    {
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "Thu, 24 Dec 2026 23:14:29 GMT",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "source": "CNBC Finance",
-      "published": "Thu, 24 Dec 2026 23:09:22 GMT",
-      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
-    },
-    {
-      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-      "link": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
-      "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 07:08:00 +0800",
-      "description": ""
-    },
-    {
-      "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-      "link": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
-      "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 06:47:24 +0800",
-      "description": ""
-    },
-    {
-      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-      "link": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
-      "source": "CNA Singapore",
-      "published": "Fri, 25 Dec 2026 06:47:04 +0800",
-      "description": ""
-    },
-    {
-      "title": "Business is booming in the year-round Christmas town",
-      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "source": "CNBC Finance",
-      "published": "Thu, 24 Dec 2026 22:35:24 GMT",
-      "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination."
     }
   ]
 }
